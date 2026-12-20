@@ -1,72 +1,90 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=210&section=header&text=Tr%E1%BA%A7n%20V%C4%83n%20Long&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Da%20Nang,%20Vietnam&descSize=17&descAlignY=58" width="100%" alt="Profile banner" />
+  <!-- Banner chuyển màu sóng động -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,12,2&height=220&section=header&text=Hi%20there,%20I'm%20Trần%20Văn%20Long%20👋&fontSize=36&fontAlignY=38&desc=Full-Stack%20Developer%20|%20DTU%20University%20🎓&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
-[![Email](https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tranlongbmt147@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lordnavnart)
+  <!-- Chữ chạy tự động gõ phím -->
+  <a href="https://github.com/Lordnavnart">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Full-Stack+Developer+from+Da+Nang;Building+GreenGive+%26+Modern+Web+Apps;Tech+Stack:+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Prisma;Turning+coffee+%E2%98%95+into+clean+code+%F0%9F%92%BB" alt="Typing SVG" />
+  </a>
 
+  <br/><br/>
+
+  <!-- Badge liên hệ nhanh -->
+  <a href="mailto:tranlongbmt147@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Lordnavnart">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </div>
 
-## About Me
+---
 
-I'm **Trần Văn Long**, a Full-Stack Developer based in Da Nang, Vietnam.
+### 👨‍💻 Về bản thân (About Me)
 
-- 🎓 Duy Tan University
-- 💻 Building modern web applications with TypeScript and Next.js
-- 🎨 Interested in UI/UX and web performance
-- 🌱 Currently working on GreenGive
-- 🤝 Open to collaboration and development opportunities
+```typescript
+const long = {
+  name: "Trần Văn Long",
+  university: "Duy Tan University (DTU) 🎓",
+  location: "Da Nang, Vietnam 🇻🇳",
+  role: "Full-Stack Web Developer",
+  currentProjects: ["GreenGive (Donation Platform)", "DaNangGo"],
+  focus: ["Next.js 15", "TypeScript", "Prisma ORM", "Tailwind CSS"],
+  askMeAbout: ["React", "REST API", "Database Design"]
+};
+```
 
-## Tech Stack
+---
 
-### Frontend
+### 🛠️ Kỹ năng & Công nghệ (Tech Stack)
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+#### 🌐 Frontend
+<p align="left">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+</p>
 
-### Backend & Database
+#### ⚙️ Backend & Database
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+#### 🧰 Tools & DevOps
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</p>
 
-### Tools
+---
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-## Featured Project
-
-### [GreenGive](https://github.com/Lordnavnart/GreenGive)
-
-A donation platform built with Next.js, TypeScript, Prisma, and Tailwind CSS.
-
-- Modern, responsive web interface
-- Authentication with NextAuth
-- Database access through Prisma
-
-## GitHub Activity
+### 📊 Thống kê GitHub (Activity Stats)
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Lordnavnart&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lordnavnart&layout=compact&theme=github_dark&hide_border=true" height="160" alt="Top languages" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Lordnavnart&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lordnavnart&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </div>
-
-## Contact
-
-- 📧 [tranlongbmt147@gmail.com](mailto:tranlongbmt147@gmail.com)
-- 💻 [GitHub](https://github.com/Lordnavnart)
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%" alt="Footer" />
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lordnavnart&theme=tokyonight&hide_border=true" />
 </div>
+
+<br/>
+
+<!-- Sóng đáy footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,12,2&height=90&section=footer" width="100%" />
+```
+
+---
+
+Dán xong và commit lại, bạn nhớ cuộn chuột xuống dưới trên trang profile để ngắm toàn bộ các phần nhé!\
